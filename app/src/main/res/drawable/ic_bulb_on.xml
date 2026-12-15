@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Bulb ON: bright yellow with glow -->
+    <!-- Glow rays -->
+    <path
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M36,6 V12 M16,18 L21,22 M56,18 L51,22 M10,36 H16 M56,36 H62"/>
+    <!-- Glass body filled with bright yellow -->
+    <path
+        android:fillColor="#FBBF24"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M36,14 C25,14 18,22 18,32 C18,39 23,45 26,49 C27,51 28,54 28,56 H44 C44,54 45,51 46,49 C49,45 54,39 54,32 C54,22 47,14 36,14 Z"/>
+    <!-- Filament lines -->
+    <path
+        android:strokeColor="#D97706"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M30,34 L33,26 L39,26 L42,34"/>
+    <!-- Metallic Base screw -->
+    <path
+        android:fillColor="#94A3B8"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2"
+        android:pathData="M28,56 h16 v4 h-16 z"/>
+    <path
+        android:fillColor="#64748B"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2"
+        android:pathData="M30,60 h12 v4 h-12 z"/>
+    <path
+        android:fillColor="#334155"
+        android:pathData="M32,64 h8 v2 h-8 z"/>
+</vector>

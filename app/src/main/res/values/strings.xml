@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">IoT App</string>
+    <string name="welcome_app">Bienvenido a mi APP</string>
+    <string name="btn_login">INGRESAR</string>
+    <string name="link_register">Registrarme</string>
+    <string name="link_forgot_password">¿Olvide mi Contraseña?</string>
+    <string name="title_recover_password">RECUPERAR CONTRASEÑA</string>
+    <string name="btn_recover">RECUPERAR</string>
+    <string name="label_enter_code">INGRESE CÓDIGO</string>
+    <string name="title_create_password">CREAR CONTRASEÑAS</string>
+    <string name="btn_create">CREAR</string>
+    <string name="title_user_register">REGISTRO DE USUARIO</string>
+    <string name="btn_register">REGISTRAR</string>
+    <string name="menu_crud_user">CRUD USUARIO</string>
+    <string name="menu_sensors">DATOS SENSOR</string>
+    <string name="menu_rfid_sensors">GESTIÓN DE SENSORES RFID</string>
+    <string name="menu_access_control">CONTROL DE ACCESO</string>
+    <string name="menu_access_history">HISTORIAL DE ACCESOS</string>
+    <string name="menu_developer">DESARROLLADOR</string>
+    <string name="title_user_management">GESTIÓN DE USUARIOS</string>
+    <string name="btn_create_users">INGRESAR USUARIOS</string>
+    <string name="btn_list_users">LISTAR USUARIOS</string>
+    <string name="title_user_list">LISTADO DE USUARIOS</string>
+    <string name="title_modify_user">MODIFICAR DATOS USUARIO</string>
+    <string name="btn_modify">MODIFICAR</string>
+    <string name="btn_delete">ELIMINAR</string>
+    <string name="title_sensors">DATOS SENSORES</string>
+    <string name="label_humidity">HUMEDAD</string>
+    <string name="label_temperature">TEMPERATURA</string>
+    <string name="title_developer">DATOS DESARROLLADOR(ES)</string>
+</resources>

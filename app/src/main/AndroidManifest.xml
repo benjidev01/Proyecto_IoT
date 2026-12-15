@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.IOT"
+        tools:replace="android:icon">
+
+        <!-- Pantalla 1: Splash Lottie (Launcher principal) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Pantalla 2: Login -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Pantallas 3 y 4: Recuperación y Creación de Contraseña -->
+        <activity
+            android:name=".RecoverPasswordActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".CreatePasswordActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Pantalla 5: Registro desde Login -->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Pantalla 6: Menú Principal -->
+        <activity
+            android:name=".MainMenuActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Pantalla 7: Menú Gestión de Usuarios -->
+        <activity
+            android:name=".UserManagementMenuActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Pantalla 8: Registro desde Gestión de Usuarios -->
+        <activity
+            android:name=".AdminRegisterUserActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Pantallas 9 y 10: Listado y Edición/Eliminación de Usuarios -->
+        <activity
+            android:name=".UserListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".EditUserActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Pantalla 11: Sensores IoT y controles interactivos -->
+        <activity
+            android:name=".SensorsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Nueva sección: Gestión de Sensores RFID -->
+        <activity
+            android:name=".RfidSensorsManagementActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Nueva pantalla: Control de Acceso -->
+        <activity
+            android:name=".ControlAccesoActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Nueva pantalla: Historial de Accesos -->
+        <activity
+            android:name=".AccessHistoryActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Pantalla 12: Datos del Desarrollador -->
+        <activity
+            android:name=".DeveloperActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Activity secundaria de respaldo -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+    </application>
+
+</manifest>

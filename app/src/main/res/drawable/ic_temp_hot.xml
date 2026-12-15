@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Sun on left -->
+    <path
+        android:fillColor="#F97316"
+        android:strokeColor="#F97316"
+        android:strokeWidth="1.5"
+        android:pathData="M18,28 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+    <path
+        android:strokeColor="#F97316"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M18,20 V22 M18,34 V36 M10,28 H12 M24,28 H26 M12.5,22.5 L14,24 M22,32 L23.5,33.5 M12.5,33.5 L14,32 M22,24 L23.5,22.5"/>
+    <!-- Thermometer outer outline -->
+    <path
+        android:strokeColor="#343E4E"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M40,32 V14 C40,10.7 37.3,8 34,8 C30.7,8 28,10.7 28,14 V32 C25.5,34 24,37.1 24,40.5 C24,46 28.5,50.5 34,50.5 C39.5,50.5 44,46 44,40.5 C44,37.1 42.5,34 40,32 Z"/>
+    <!-- Thermometer bulb hot liquid (warm red/orange) rising higher -->
+    <path
+        android:fillColor="#ED1C24"
+        android:pathData="M34,48 C30.7,48 28,45.3 28,42 C28,39.6 29.4,37.5 31.5,36.5 V16 H36.5 V36.5 C38.6,37.5 40,39.6 40,42 C40,45.3 37.3,48 34,48 Z"/>
+    <!-- Measurement ticks -->
+    <path
+        android:strokeColor="#343E4E"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M48,16 H44 M48,22 H44 M48,28 H44"/>
+</vector>

@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Flashlight OFF: angled flashlight turned off, crisp outline -->
+    <!-- Head bezel -->
+    <path
+        android:fillColor="#F1F5F9"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M35,16 L48,29 L41,36 L28,23 Z"/>
+    <!-- Body handle -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M28,23 L12,39 L19,46 L35,30 Z"/>
+    <!-- Switch button -->
+    <path
+        android:fillColor="#94A3B8"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2"
+        android:pathData="M22,29 L25,32 L22,35 L19,32 Z"/>
+    <!-- Tail cap -->
+    <path
+        android:fillColor="#64748B"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2"
+        android:pathData="M12,39 L7,44 L14,51 L19,46 Z"/>
+</vector>
